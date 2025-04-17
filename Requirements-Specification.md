@@ -1,7 +1,7 @@
-## Sample Requirements: Library Management System /n
+## Sample Requirements: Library Management System \n
  
-Functional Requirements /n
-• FR01: The system shall allow users to register and log in. /n
+Functional Requirements \n
+• FR01: The system shall allow users to register and log in. \n
 • FR02: The system shall allow users to search for books by title, author, or ISBN. 
 • FR03: The system shall allow users to borrow available books. 
 • FR04: The system shall allow users to return borrowed books. 
